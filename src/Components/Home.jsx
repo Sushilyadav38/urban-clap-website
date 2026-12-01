@@ -1,8 +1,8 @@
 import React from "react";
-import Cleaning from "./../assets/cleaning.jpeg";
-import Plumbing from "./../assets/plumbing.jpeg";
-import Eletrician from "./../assets/eletrician.jpeg";
-import Haircut from "./../assets/haircut.jpeg";
+import Cleaning from "../assets/cleaning.jpeg";
+import Plumbing from "../assets/plumbing.jpeg";
+import Eletrician from "../assets/eletrician.jpeg";
+import Haircut from "../assets/haircut.jpeg";
 import HowItWorks from "./HowItWorks";
 import Contact from "./Contact";
 
