@@ -2,10 +2,10 @@ import React from "react";
 import { Route, Routes } from "react-router-dom";
 import Service from "./components/Service";
 import Footer from "./components/Footer";
-import Contact from "./Components/Contact";
+import Contact from "./components/Contact";
 import MyNavbar from "./components/MyNavbar";
-import Home from "./Components/Home";
-import HowItWorks from "./Components/HowItWorks";
+import Home from "./components/Home";
+import HowItWorks from "./components/HowItWorks";
 
 const App = () => {
   return (
